@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The Cat Clearly Did Not Knock Over That Mug": one square picture of a house cat sitting calmly beside a knocked-over coffee mug, looking completely innocent. Pure-Python rasterizer, no PIL dependency, 1024x1024 PNG to /output/entry.png.
